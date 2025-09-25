@@ -1,0 +1,100 @@
+/* Importação de uma fonte moderna e limpa */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* FUNDO PRETO */
+    background-color: #1a1a1a; 
+    /* Texto principal em branco suave */
+    color: #f0f0f0; 
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    /* Título principal em branco puro */
+    color: #ffffff; 
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+h2 {
+    /* Subtítulo em cinza claro para suavizar */
+    color: #b0b0b0; 
+    font-size: 1.6em;
+    font-weight: 400;
+}
+
+.cronometro-container {
+    /* Caixa do cronômetro em cinza escuro ou preto para manter a neutralidade */
+    background-color: #2c2c2c; 
+    padding: 40px 50px;
+    border-radius: 8px; 
+    /* Sombra mais suave em fundos escuros */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4); 
+    /* Borda sutil */
+    border: 1px solid #444; 
+}
+
+.data-inicio {
+    /* Cor de destaque suave (cinza-azulado) */
+    font-size: 1.1em;
+    color: #99aab5; 
+    margin-bottom: 20px;
+}
+
+.tempo-decorrido {
+    padding: 25px;
+    /* Fundo sutil para o tempo (cinza mais claro) */
+    background-color: #383838; 
+    border-radius: 6px;
+}
+
+#cronometro {
+    /* Cor de destaque forte (ex: Dourado/Âmbar ou Ciano) */
+    /* Usei um Ciano/Turquesa vibrante (#00bcd4) que funciona bem com preto */
+    font-size: 2.0em;
+    font-weight: 600;
+    color: #00bcd4; 
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.mensagem {
+    margin-top: 25px;
+    font-style: italic;
+    color: #a8a8a8;
+    font-size: 0.95em;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    /* Fundo do rodapé em um cinza escuro */
+    background-color: #222; 
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    color: #c0c0c0;
+    margin-top: 5px;
+}
+
+/* Garante que o player de áudio não tenha um fundo branco */
+#musica {
+    filter: invert(0.9); /* Inverte as cores do player para que ele não contraste muito com o fundo preto */
+    background: transparent; 
+}
